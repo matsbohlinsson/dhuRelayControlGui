@@ -1,0 +1,58 @@
+:root{
+  --glass-bg: rgba(255,255,255,0.04);
+  --glass-border: rgba(255,255,255,0.10);
+}
+
+.bg-app{
+  background: radial-gradient(1200px 800px at 20% 20%, rgba(76, 110, 245, 0.20), transparent 55%),
+              radial-gradient(900px 700px at 90% 10%, rgba(0, 255, 170, 0.10), transparent 55%),
+              radial-gradient(900px 700px at 30% 90%, rgba(255, 193, 7, 0.10), transparent 55%),
+              #0b0f17;
+  color: #e9ecef;
+}
+
+.glass{
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(10px);
+}
+
+.shadow-soft{
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.relay-row{
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.relay-row:hover{
+  background: rgba(255,255,255,0.05);
+}
+
+.form-switch .form-check-input{
+  cursor: pointer;
+  width: 3.0rem;
+  height: 1.5rem;
+}
+
+.status-dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.status-ok{ background: #1dd75f; }
+.status-bad{ background: #ff4d4d; }
+.status-unknown{ background: #adb5bd; }
+
+/* Relay click timer */
+.timer-readout{
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+

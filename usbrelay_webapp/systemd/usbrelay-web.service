@@ -1,0 +1,17 @@
+[Unit]
+Description=USB Relay Web UI
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/usbrelay_webapp
+ExecStart=/usr/bin/env bash -lc 'APP_HOST=0.0.0.0 APP_PORT=8080 USBRELAY_PREFIX=6QMBS RELAY_COUNT=8 CAMERA_URL=http://10.243.1.5:8889/cam/ USBRELAY_USE_SUDO=1 /usr/bin/python3 app.py'
+Restart=on-failure
+RestartSec=1
+
+# If you want to run as a dedicated user, set User=... and configure sudoers accordingly.
+# User=pi
+
+[Install]
+WantedBy=multi-user.target
